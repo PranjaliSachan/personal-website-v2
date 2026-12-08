@@ -364,16 +364,16 @@
   content: '';
   position: absolute;
   inset: 34px 32px 34px;
-  background: url('../images/pranjali-photo.jpeg') center / contain no-repeat;
-  filter: grayscale(1) contrast(.85) brightness(.9) blur(1.8px);
-  transform: translate(5px, -1px);
-  opacity: .17;
+  background: url('../images/pranjali-pp.jpeg') center / contain no-repeat;
+  filter: grayscale(1) contrast(.85) brightness(.9) blur(.8px);
+  transform: translate(2px, 0);
+  opacity: .1;
   mix-blend-mode: screen;
   pointer-events: none;
 }
 .portrait-greeting { z-index: 2; }
 @media (max-width: 760px) {
-  .portrait-frame::after { inset: 26px 24px 30px; transform: translate(3px, -1px); opacity: .14; }
+  .portrait-frame::after { inset: 26px 24px 30px; transform: translate(1px, 0); opacity: .08; }
 }
 /* Follow the outer silhouette inside the padded portrait frame. */
 .portrait-frame img,
@@ -462,3 +462,21 @@
   to { opacity: 1; transform: translateX(-50%) scaleX(1); }
 }
 @media(prefers-reduced-motion: reduce) { .greeting-message::after { animation: none; } }
+
+/* Display the portrait without blur or an offset exposure layer. */
+.portrait-frame img { filter: grayscale(1) contrast(.9) brightness(.88); }
+.portrait-frame::after { content: none; }
+/* Preserve the square photo proportions at the original frame size. */
+.hero-portrait { max-width: 520px; }
+.portrait-frame { aspect-ratio: auto; padding: 34px 32px 30px; }
+.portrait-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+@media(max-width: 760px) {
+  .hero-portrait { max-width: 440px; }
+  .portrait-frame { padding: 26px 24px; }
+}
