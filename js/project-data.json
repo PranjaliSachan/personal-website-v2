@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Quimby Digital",
+    "category": "WordPress",
+    "tag": "Custom themes \u00b7 Digital agency",
+    "description": "A digital home built around a creative agency\u2019s work, services, and content.",
+    "image": "Quimby-Home.png",
+    "url": "https://quimbydigital.com/",
+    "stack": "WordPress / Custom Theme",
+    "detail": "A high-performance agency website with custom theme development, CMS architecture, and clear paths from discovery to enquiry."
+  },
+  {
+    "name": "ResumeOptimAI",
+    "category": "Applications",
+    "tag": "Next.js \u00b7 AI-assisted tools",
+    "description": "Helping job seekers tailor their r\u00e9sum\u00e9s to the opportunity in front of them.",
+    "image": "project-09.png",
+    "url": "https://resumeoptimai.com/",
+    "stack": "Next.js",
+    "detail": "An AI-assisted r\u00e9sum\u00e9 editing experience that supports tailoring a r\u00e9sum\u00e9 to individual job descriptions."
+  },
+  {
+    "name": "Compassion Recovery",
+    "category": "WordPress",
+    "tag": "Healthcare \u00b7 Responsive development",
+    "description": "A clearer path to treatment, resources, and compassionate care.",
+    "image": "compassion-recovery-home.png",
+    "url": "https://compassionrecoverycenters.com/",
+    "stack": "WordPress / Healthcare",
+    "detail": "A healthcare website presenting mental health and addiction recovery services, including outpatient, IOP, and virtual treatment programs."
+  },
+  {
+    "name": "Lenzip",
+    "category": "WordPress",
+    "tag": "Manufacturing \u00b7 Product catalogs",
+    "description": "Making a complex manufacturing catalog feel easy to explore.",
+    "image": "Lenzip-Home.png",
+    "url": "https://lenzip.com/",
+    "stack": "WordPress / Build + Launch",
+    "detail": "A manufacturing website and product catalog focused on organizing technical product information and supporting a clear browsing experience."
+  },
+  {
+    "name": "Rumzer",
+    "category": "Applications",
+    "tag": "Angular \u00b7 Compliance platform",
+    "description": "Making product compliance information more approachable.",
+    "image": "project-08.png",
+    "url": "https://rumzer.com/",
+    "stack": "Angular",
+    "detail": "A product compliance platform covering EU REACH, POPs, Prop 65, PFAS, and other international product regulations."
+  },
+  {
+    "name": "Cornerstone",
+    "category": "WordPress",
+    "tag": "Business services \u00b7 Content architecture",
+    "description": "A focused digital presence for a licensing management business.",
+    "image": "Cornerstone-website.png",
+    "url": "https://cornerstonelicensing.com/",
+    "stack": "WordPress / Business Solution",
+    "detail": "A corporate website for regulatory licensing management, with an emphasis on clear information and trust."
+  }
+]
