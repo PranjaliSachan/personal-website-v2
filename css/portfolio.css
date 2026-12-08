@@ -258,7 +258,7 @@
 
 /* A restrained rotating wireframe cube. */
 .nav-code { font-family: monospace; color: var(--orange); font-size: 17px; }
-.wordmark .brand-code { font-family: monospace; font-size: 32px; }
+.wordmark .brand-code { font-family: monospace; font-size: 32px; margin-left: 2px; }
 .tech-cube {
   display: block;
   position: relative;
